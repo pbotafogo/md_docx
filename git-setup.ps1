@@ -44,7 +44,7 @@ Write-Host "`n📋 Verificando configuração..." -ForegroundColor Cyan
 git remote -v
 
 Write-Host "`n🚀 Pronto! Agora você pode usar:" -ForegroundColor Green
-Write-Host "   .\git-push.ps1 `"mensagem do commit`"" -ForegroundColor White
+Write-Host "   .\git-push.ps1 'mensagem do commit'" -ForegroundColor White
 Write-Host "`nou para o primeiro push:" -ForegroundColor Yellow
 Write-Host "   git push -u origin main" -ForegroundColor White
 Write-Host ""
