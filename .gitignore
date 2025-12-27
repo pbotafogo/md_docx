@@ -59,3 +59,9 @@ desktop.ini
 *_output.docx
 *_ciclo.md
 *_volta.md
+
+# Scripts Git (não versionados pois são gerados)
+# Descomente para versionar os scripts:
+# git-push.ps1
+# git-setup.ps1
+# GIT_GUIDE.md
