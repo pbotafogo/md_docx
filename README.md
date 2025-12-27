@@ -33,8 +33,8 @@ Conversor bidirecional de arquivos **Markdown** ⇄ **Word** com interface gráf
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/conversor_md_word.git
-cd conversor_md_word
+git clone https://github.com/pbotafogo/md_docx.git
+cd md_docx
 
 # Crie e ative o ambiente virtual
 python -m venv .venv
@@ -147,7 +147,7 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 
 ## 📧 Suporte
 
-Encontrou um bug ou tem uma sugestão? [Abra uma issue](https://github.com/seu-usuario/conversor_md_word/issues)
+Encontrou um bug ou tem uma sugestão? [Abra uma issue](https://github.com/pbotafogo/md_docx/issues)
 
 ---
 
